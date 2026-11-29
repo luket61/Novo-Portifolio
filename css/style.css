@@ -1,0 +1,634 @@
+
+/* =====================================
+   1. VARIÁVEIS GLOBAIS
+===================================== */
+
+:root {
+  --fonte-titulo: "Domine", Georgia, serif;
+  --fonte-corpo: "Segoe UI", Tahoma, sans-serif;
+
+  --azul: #174a7e;
+  --azul-escuro: #102f50;
+  --azul-claro: #dceaf7;
+
+  --cor-fundo: #f2f5f9;
+  --cor-card: #ffffff;
+  --cor-texto: #344054;
+  --cor-destaque: #2584c7;
+
+  --sombra: 0 4px 15px rgba(16, 47, 80, 0.08);
+  --borda: #e2e8f0;
+}
+
+/* =====================================
+   2. RESET E CONFIGURAÇÕES GERAIS
+===================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+  font-family: var(--fonte-corpo);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* =====================================
+   3. CONTAINER
+===================================== */
+
+.container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+/* =====================================
+   4. CABEÇALHO
+===================================== */
+
+.portfolio-header {
+  background: linear-gradient(
+    135deg,
+    var(--azul-escuro),
+    var(--azul)
+  );
+
+  color: #ffffff;
+  padding: 45px 0;
+  text-align: center;
+  border-bottom: 5px solid var(--cor-destaque);
+}
+
+.header-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.info-principal {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.foto-perfil {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #ffffff;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
+  margin-bottom: 18px;
+}
+
+.info-principal h1 {
+  font-family: var(--fonte-titulo);
+  font-size: 2.2rem;
+  color: #ffffff;
+  margin-bottom: 12px;
+}
+
+.info-principal h2 {
+  color: #c9e5ff;
+  font-size: 1.3rem;
+  margin-bottom: 12px;
+}
+
+.info-principal p {
+  color: #ffffff;
+  font-size: 1.05rem;
+  margin-bottom: 4px;
+}
+
+/* =====================================
+   5. TÍTULOS E TEXTOS
+===================================== */
+
+h2 {
+  color: var(--azul);
+  font-size: 1.6rem;
+  margin-bottom: 15px;
+}
+
+h3 {
+  color: var(--azul);
+  font-size: 1.25rem;
+  margin-bottom: 12px;
+}
+
+p {
+  color: var(--cor-texto);
+  font-size: 1rem;
+}
+
+/* =====================================
+   6. CARTÕES
+===================================== */
+
+.card {
+  display: flex;
+  flex-direction: column;
+
+  background-color: var(--cor-card);
+  padding: 30px;
+  margin-bottom: 25px;
+
+  border-radius: 12px;
+  border: 1px solid var(--borda);
+  box-shadow: var(--sombra);
+}
+
+.card h2 {
+  color: var(--azul);
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--borda);
+}
+
+/* =====================================
+   7. DADOS PESSOAIS
+===================================== */
+
+.dados-lista {
+  list-style: none;
+  margin-bottom: 20px;
+}
+
+.dados-lista li {
+  margin-bottom: 10px;
+  font-size: 1rem;
+  color: var(--cor-texto);
+}
+
+.dados-lista strong {
+  color: var(--azul);
+}
+
+.foto-dados {
+  width: 100%;
+  max-width: 350px;
+  height: auto;
+  object-fit: contain;
+  align-self: center;
+  border-radius: 10px;
+}
+
+/* =====================================
+   8. HABILIDADES
+===================================== */
+
+.habilidades-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.badge {
+  background-color: var(--azul-claro);
+  color: var(--azul-escuro);
+
+  padding: 10px 18px;
+  border-radius: 30px;
+
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.badge:hover {
+  background-color: var(--azul);
+  color: #ffffff;
+  transform: translateY(-3px);
+}
+
+/* =====================================
+   9. PROJETOS
+===================================== */
+
+.projeto-item {
+  margin-bottom: 25px;
+  padding-bottom: 25px;
+  border-bottom: 1px dashed var(--borda);
+}
+
+.projeto-item:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.projeto-item h3 {
+  color: var(--azul);
+  margin-bottom: 15px;
+}
+
+.projeto-item img {
+  width: 100%;
+  max-width: 450px;
+  height: auto;
+  max-height: 300px;
+  object-fit: contain;
+  display: block;
+  margin: 15px auto;
+  border-radius: 10px;
+}
+
+.projeto-item p {
+  margin-bottom: 12px;
+  text-align: justify;
+}
+
+/* =====================================
+   10. CONSIDERAÇÕES FINAIS
+===================================== */
+
+.consideracoes {
+  text-align: center;
+  align-items: center;
+}
+
+.consideracoes p {
+  font-style: italic;
+  font-size: 1.1rem;
+  color: var(--azul);
+  max-width: 750px;
+  margin-bottom: 20px;
+}
+
+.consideracoes img {
+  width: 100%;
+  max-width: 450px;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* =====================================
+   11. RODAPÉ
+===================================== */
+
+.portfolio-footer {
+  background-color: var(--azul-escuro);
+  text-align: center;
+  padding: 25px;
+}
+
+.portfolio-footer p {
+  color: #ffffff;
+  font-size: 0.9rem;
+}
+
+/* =====================================
+   12. RESPONSIVIDADE
+===================================== */
+
+@media (max-width: 768px) {
+
+  .container {
+    padding: 18px;
+  }
+
+  .portfolio-header {
+    padding: 30px 0;
+  }
+
+  .info-principal h1 {
+    font-size: 1.7rem;
+  }
+
+  .card {
+    padding: 20px;
+  }
+
+  .card h2 {
+    font-size: 1.35rem;
+  }
+
+  .habilidades-grid {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .badge {
+    text-align: center;
+  }
+
+  .projeto-item img {
+    max-width: 100%;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .foto-perfil {
+    width: 130px;
+    height: 130px;
+  }
+
+  .info-principal h1 {
+    font-size: 1.4rem;
+  }
+
+  .info-principal h2 {
+    font-size: 1.1rem;
+  }
+
+  .dados-lista li {
+    font-size: 0.95rem;
+  }
+
+  .consideracoes p {
+    font-size: 1rem;
+  }
+
+}
+
+
+
+/* =====================================
+   13. MENU DE NAVEGAÇÃO
+===================================== */
+
+.portfolio-nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.portfolio-nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+  padding: 9px 17px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 30px;
+  transition: 0.3s ease;
+}
+
+.portfolio-nav a:hover {
+  background-color: #ffffff;
+  color: var(--azul-escuro);
+  transform: translateY(-2px);
+}
+
+/* =====================================
+   14. APRESENTAÇÃO
+===================================== */
+
+#sobre > p {
+  margin-bottom: 15px;
+  text-align: justify;
+}
+
+#sobre h3 {
+  margin-top: 15px;
+}
+
+/* =====================================
+   15. GALERIA DE PROJETOS
+===================================== */
+
+.projetos-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 20px;
+}
+
+.projeto-item {
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  border: 1px solid var(--borda);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 0;
+  box-shadow: var(--sombra);
+}
+
+.projeto-item h3 {
+  min-height: 55px;
+}
+
+.projeto-item img {
+  width: 100%;
+  height: 220px;
+  object-fit: contain;
+  margin: 10px 0 18px;
+}
+
+.projeto-item p {
+  text-align: left;
+  margin-bottom: 12px;
+}
+
+/* =====================================
+   16. ÁREA DE CONTATO
+===================================== */
+
+.contato {
+  text-align: center;
+  align-items: center;
+}
+
+.contato > p {
+  max-width: 700px;
+  margin-bottom: 20px;
+}
+
+.contato-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.contato-link {
+  display: inline-block;
+  background-color: var(--azul);
+  color: #ffffff;
+  text-decoration: none;
+  padding: 12px 22px;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.contato-link:hover {
+  background-color: var(--azul-escuro);
+  transform: translateY(-3px);
+}
+
+/* =====================================
+   17. RODAPÉ
+===================================== */
+
+.portfolio-footer a {
+  display: inline-block;
+  color: #c9e5ff;
+  text-decoration: none;
+  margin-top: 8px;
+}
+
+.portfolio-footer a:hover {
+  text-decoration: underline;
+}
+
+/* =====================================
+   18. ACESSIBILIDADE
+===================================== */
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 10px;
+  z-index: 1000;
+  background-color: #ffffff;
+  color: var(--azul-escuro);
+  padding: 12px;
+  border-radius: 5px;
+}
+
+.skip-link:focus {
+  left: 10px;
+}
+
+a:focus-visible {
+  outline: 3px solid #f5b942;
+  outline-offset: 4px;
+}
+
+/* =====================================
+   19. AJUSTES PARA CELULARES
+===================================== */
+
+@media (max-width: 768px) {
+
+  .portfolio-nav {
+    gap: 8px;
+  }
+
+  .portfolio-nav a {
+    padding: 8px 12px;
+    font-size: 0.85rem;
+  }
+
+  .projetos-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .projeto-item h3 {
+    min-height: auto;
+  }
+
+  .contato-links {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .contato-link {
+    width: 100%;
+    text-align: center;
+  }
+
+}
+
+
+/* =====================================
+   20. EFEITO LIVRO (FORMAÇÃO)
+   ===================================== */
+.livro-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 25px;
+  perspective: 1200px; /* Cria a profundidade 3D */
+}
+
+.livro {
+  position: relative;
+  width: 340px;
+  height: 360px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(16, 47, 80, 0.15);
+  background-color: var(--cor-card);
+}
+
+/* Página interna com o texto */
+.livro-conteudo {
+  width: 100%;
+  height: 100%;
+  padding: 25px;
+  border: 1px solid var(--borda);
+  border-left: 6px solid var(--azul); /* Simula a lombada interna */
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: linear-gradient(to right, #eef4fa 0%, #ffffff 12%);
+}
+
+/* Capa com a imagem */
+.livro-capa {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+  transform-origin: left center; /* Fixa a dobra no lado esquerdo */
+  transition: transform 0.8s cubic-bezier(0.25, 1, 0.5, 1);
+  z-index: 2;
+  box-shadow: 4px 0 15px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+}
+
+.livro-capa img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Etiqueta indicando interação */
+.livro-dica {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  background-color: rgba(16, 47, 80, 0.85);
+  color: #ffffff;
+  font-size: 0.8rem;
+  padding: 6px 12px;
+  border-radius: 20px;
+}
+
+/* Ação de abrir o livro ao passar o mouse */
+.livro:hover .livro-capa {
+  transform: rotateY(-135deg);
+}
+
+/* Ajuste para telas pequenas */
+@media (max-width: 480px) {
+  .livro {
+    width: 280px;
+    height: 380px;
+  }
+  .livro:hover .livro-capa {
+    transform: rotateY(-110deg);
+  }
+}
