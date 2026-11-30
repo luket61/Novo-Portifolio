@@ -20,9 +20,6 @@
   --borda: #e2e8f0;
 }
 
-/* =====================================
-   2. RESET E CONFIGURAÇÕES GERAIS
-===================================== */
 
 * {
   margin: 0;
@@ -617,9 +614,9 @@ a:focus-visible {
   border-radius: 20px;
 }
 
-/* Ação de abrir o livro ao passar o mouse */
+/* Abrir o livro ao passar o mouse */
 .livro:hover .livro-capa {
-  transform: rotateY(-135deg);
+  transform: rotateY(-110deg);
 }
 
 /* Ajuste para telas pequenas */
@@ -629,6 +626,6 @@ a:focus-visible {
     height: 380px;
   }
   .livro:hover .livro-capa {
-    transform: rotateY(-110deg);
+    transform: rotateY(-120deg);
   }
 }
